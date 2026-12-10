@@ -1,18 +1,16 @@
 {
   "shows": [
     {
-      "venue": "Lexington Porchfest",
-      "date": "2026-09-26",
-      "time": "3:45–4:30 p.m.",
-      "location": "44 Sanderson Road, Lexington · Free, all ages",
-      "ticketUrl": "https://lexingtonporchfest.org/"
+      "venue": "Midway Cafe",
+      "date": "2026-12-26",
+      "time": "7–11 p.m.",
+      "location": "Hippie Hour w/ Mystical Misfits followed by Scrod! · 3496 Washington St, Boston, MA 02130",
+      "ticketUrl": "https://tockify.com/midwaycafejp/detail/2786/1798329600000"
     },
     {
-      "venue": "The Jungle",
-      "date": "2026-11-19",
-      "time": "8–8:40 p.m.",
-      "location": "6 Sanborn Ct, Somerville · Free (donations suggested), 21+",
-      "ticketUrl": "https://www.thejunglemusicclub.com/"
+      "venue": "Midway Cafe",
+      "date": "2027-03-31",
+      "location": "Details TBA · 3496 Washington St, Boston, MA 02130"
     }
   ]
 }
