@@ -82,8 +82,12 @@ npx wrangler pages deploy _site --project-name scrod-website --branch main
 3. **Custom domains.** Cloudflare dashboard → Workers & Pages →
    scrod-website → Custom domains → add `scrodphunk.org` and
    `www.scrodphunk.org`.
-4. **Turn off GitHub Pages.** Repo Settings → Pages → Source: None. Then
-   delete the `CNAME` file (GitHub Pages only).
+4. **GitHub Pages stays off.** Done 2026-12-10; the `CNAME` file is gone
+   too. The site is served only by Cloudflare. If Pages ever gets
+   re-enabled, turn it off with
+   `gh api -X DELETE repos/scrod-band/website/pages` (the Settings → Pages
+   screen no longer has a "None" source; its ⋯ → "Unpublish site" only
+   stops the site and leaves Pages configured).
 5. **Staging.** Create a `staging` branch from `main`.
 6. **CMS.** Sign in at https://app.pagescms.org with GitHub, install the
    Pages CMS app on `scrod-band/website`, open the repo, and edit on `main`.
